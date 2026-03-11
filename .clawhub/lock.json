@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "skills": {
+    "tavily-search": {
+      "version": "1.0.0",
+      "installedAt": 1773071583329
+    },
+    "summarize": {
+      "version": "1.0.0",
+      "installedAt": 1773071583761
+    },
+    "agent-browser": {
+      "version": "0.2.0",
+      "installedAt": 1773071584211
+    },
+    "find-skills": {
+      "version": "0.1.0",
+      "installedAt": 1773071584641
+    },
+    "github": {
+      "version": "1.0.0",
+      "installedAt": 1773071585044
+    },
+    "obsidian": {
+      "version": "1.0.0",
+      "installedAt": 1773071585472
+    },
+    "notion": {
+      "version": "1.0.0",
+      "installedAt": 1772179754667
+    },
+    "weather": {
+      "version": "1.0.0",
+      "installedAt": 1773071585915
+    },
+    "tencentcloud-lighthouse-skill": {
+      "version": "1.0.0",
+      "installedAt": 1772179839761
+    },
+    "xiaohongshu-mcp": {
+      "version": "1.0.0",
+      "installedAt": 1772386802692
+    },
+    "browser-use": {
+      "version": "1.0.2",
+      "installedAt": 1772504645116
+    }
+  }
+}
